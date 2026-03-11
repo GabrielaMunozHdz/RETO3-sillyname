@@ -1,0 +1,20 @@
+{
+  "name": "reto3",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "start:node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1",
+    "sillyname": "^0.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
